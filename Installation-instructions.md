@@ -5,7 +5,7 @@ _If you're already familiar with userscripts, you can just grab it from this URL
 _Also don't run 7TV extension alongside NipahTV, all features have been implemented._
 
 ***
-
+ 
 # Installation instructions
 
 To begin installing NipahTV, ensure you have an userscript manager extension such as Violentmonkey (recommended) installed in your browser. If you haven't installed one yet, please click on the appropriate link for your browser: [Chrome](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/), [Edge](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao)
