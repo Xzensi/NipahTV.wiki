@@ -1,5 +1,3 @@
-***
-
 _**Too Long Didn't Read version:**_
 
 _If you're already familiar with userscripts, you can just grab it from this URL: https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js_
