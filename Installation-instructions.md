@@ -11,13 +11,13 @@ To begin installing NipahTV, ensure you have a userscript manager extension such
 
 If you're using Chrome or Edge, please proceed to the instructions below. If you're using Firefox or Brave, please skip to the next section.
 
-## Chrome/Edge:
+## For Chrome/Edge users:
 
 [Click here to install the script.](https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js) A new page will open asking you to install the script. Click the "+ Close" button to install the script and close the page. That's all there is to it, enjoy!
 
 ![chrome_1](https://github.com/Xzensi/NipahTV/assets/14015478/425378da-65eb-46c9-b6cb-f09cbb73ff28)
 
-## Firefox/Brave:
+## For Firefox/Brave users:
 
 After installing Violentmonkey, click on the extension and open it's dashboard.
 
