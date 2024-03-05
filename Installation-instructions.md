@@ -1,13 +1,18 @@
+***
+
+_**Too Long Didn't Read version:**_
+
+_If you're already familiar with userscripts, you can just grab it from this URL: https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js_
+
+_Also don't run 7TV extension alongside NipahTV, all features have been implemented._
+
+***
+
 # Installation instructions
 
-
-***
-
-_TLDR; If you're already familiar with userscripts, you can just grab it from this URL: https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js_
-
-***
-
 To begin installing NipahTV, ensure you have an userscript manager extension such as Violentmonkey (recommended) installed in your browser. If you haven't installed one yet, please click on the appropriate link for your browser: [Chrome](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/), [Edge](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao)
+
+NipahTV has fully implemented all 7TV features. It is not recommended to enable the 7TV extension alongside NipahTV.
 
 If you're using Chrome or Edge, please proceed to the instructions below. If you're using Firefox or Brave, please skip to the next section.
 
