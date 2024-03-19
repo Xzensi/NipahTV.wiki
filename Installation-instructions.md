@@ -2,7 +2,7 @@ _**Too Long Didn't Read version:**_
 
 _If you're already familiar with userscripts, you can just grab it from this URL: https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js_
 
-_Also don't run 7TV extension alongside NipahTV, all features have been implemented._
+_Also don't enable 7TV extension alongside NipahTV on the Kick domain, all features have been implemented. Make sure to disable 7TV for the kick domain._
 
 ***
  
@@ -37,5 +37,17 @@ It will ask you to input an URL, enter ` https://raw.githubusercontent.com/Xzens
 On a new page it will ask you to install the script. Press "+ Close" to install and close the page.
 
 ![chrome_1](https://github.com/Xzensi/NipahTV/assets/14015478/425378da-65eb-46c9-b6cb-f09cbb73ff28)
+
+If you want to keep using 7TV for other sites like Twitch or Youtube, make sure the extension is not enabled on the Kick domain.
+To do this, go to your extensions and follow the following steps to disable it.
+
+### For Brave/Chrome users:
+![image](https://github.com/Xzensi/NipahTV/assets/14015478/c3de8234-9b73-4f4e-845b-30da2a3f5ea3)
+![image](https://github.com/Xzensi/NipahTV/assets/14015478/b5f10eef-4099-4cbf-9953-19853bee425e)
+
+### For Firefox users:
+![image](https://github.com/Xzensi/NipahTV/assets/14015478/de1c1c0e-afca-4005-b259-906867e7499d)
+![image](https://github.com/Xzensi/NipahTV/assets/14015478/a2066df3-ae22-42c0-a9e7-421cc6d71ddd)
+![image](https://github.com/Xzensi/NipahTV/assets/14015478/8d752f8d-70af-418e-bcb7-9013de0d0378)
 
 That's all there is to it, enjoy!
