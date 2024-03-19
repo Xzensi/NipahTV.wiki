@@ -16,7 +16,7 @@ If you're using Chrome or Edge, please proceed to the instructions below. If you
 
 ## For Chrome/Edge users:
 
-[Click here to install the script.](https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js) A new page will open asking you to install the script. Click the "+ Close" button to install the script and close the page. Lastly, make sure to read the part about 7TV in 
+[Click here to install the script.](https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js) A new page will open asking you to install the script. Click the "+ Close" button to install the script and close the page. Lastly, make sure to [read the part about 7TV in this section](https://github.com/Xzensi/NipahTV/wiki/Installation-instructions#want-to-keep-7tv-for-twitch-or-youtube).
 
 ![chrome_1](https://github.com/Xzensi/NipahTV/assets/14015478/425378da-65eb-46c9-b6cb-f09cbb73ff28)
 
