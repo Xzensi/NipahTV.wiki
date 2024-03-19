@@ -16,7 +16,7 @@ If you're using Chrome or Edge, please proceed to the instructions below. If you
 
 ## For Chrome/Edge users:
 
-[Click here to install the script.](https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js) A new page will open asking you to install the script. Click the "+ Close" button to install the script and close the page. That's all there is to it, enjoy!
+[Click here to install the script.](https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js) A new page will open asking you to install the script. Click the "+ Close" button to install the script and close the page. Lastly, make sure to read the part about 7TV in 
 
 ![chrome_1](https://github.com/Xzensi/NipahTV/assets/14015478/425378da-65eb-46c9-b6cb-f09cbb73ff28)
 
@@ -38,6 +38,7 @@ On a new page it will ask you to install the script. Press "+ Close" to install 
 
 ![chrome_1](https://github.com/Xzensi/NipahTV/assets/14015478/425378da-65eb-46c9-b6cb-f09cbb73ff28)
 
+## Want to keep 7TV for Twitch or Youtube?
 If you want to keep using 7TV for other sites like Twitch or Youtube, make sure the extension is not enabled on the Kick domain.
 To do this, go to your extensions and follow the following steps to disable it.
 
