@@ -1,6 +1,6 @@
 _**Too Long Didn't Read version:**_
 
-_If you're already familiar with userscripts, you can just grab it from this URL: https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js_
+_If you're already familiar with userscripts, you can just grab it from this URL: https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/userscript/client.user.js_
 
 _Also don't enable 7TV extension alongside NipahTV on the Kick domain, all features have been implemented. Make sure to disable 7TV for the kick domain._
 
@@ -16,7 +16,7 @@ If you're using Chrome or Edge, please proceed to the instructions below. If you
 
 ## For Chrome/Edge users:
 
-[Click here to install the script.](https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js) A new page will open asking you to install the script. Click the "+ Close" button to install the script and close the page. Lastly, make sure to [read the part about 7TV in this section](https://github.com/Xzensi/NipahTV/wiki/Installation-instructions#want-to-keep-7tv-for-twitch-or-youtube).
+[Click here to install the script.](https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/userscript/client.user.js) A new page will open asking you to install the script. Click the "+ Close" button to install the script and close the page. Lastly, make sure to [read the part about 7TV in this section](https://github.com/Xzensi/NipahTV/wiki/Installation-instructions#want-to-keep-7tv-for-twitch-or-youtube).
 
 ![chrome_1](https://github.com/Xzensi/NipahTV/assets/14015478/425378da-65eb-46c9-b6cb-f09cbb73ff28)
 
@@ -30,7 +30,7 @@ Next in the topleft corner click on the plus icon and choose "Install from URL".
 
 ![image](https://github.com/Xzensi/NipahTV/assets/14015478/af8684d1-0837-475f-9ade-a23312ed8c57)
 
-It will ask you to input an URL, enter ` https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/client.user.js `
+It will ask you to input an URL, enter ` https://raw.githubusercontent.com/Xzensi/NipahTV/master/dist/userscript/client.user.js `
 
 ![image](https://github.com/Xzensi/NipahTV/assets/14015478/467acd96-6f14-45cb-adcb-9c4adec2d9e3)
 
